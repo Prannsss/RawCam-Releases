@@ -19,7 +19,7 @@ Phones sharpen, smooth and brighten every picture before you see it. Skin turns 
 ### Photos
 - **RAW, JPEG or both.** RAW is saved as DNG, which Lightroom and other editors open
 - **More pixels**, made from several frames. You can take the next photo while the detail is added
-- **Portraits** of people, pets and things. The background gets blurrier the further away it is
+- **Portraits** of people, pets and things, cut out by distance. People and the friends beside them stay sharp, and the background gets blurrier the further away it is
 - **Five portrait lights:** Natural, Studio, Stage, Stage Mono and High-Key
 - **Night photos** with a tab of their own, and **Auto HDR**, which keeps bright skies
 - **Self-timer**, flash, and a screen light for selfies
@@ -71,7 +71,7 @@ Not sure? The phone check in RawCam tries it out and tells you in plain words. T
 
 ## Questions
 
-**Why is it about 47 MB?** Most of that is what finds people and distances for portraits. It is inside the app, so it works without internet and no photo leaves your phone.
+**Why is it about 43 MB?** Most of that is what finds people and distances for portraits. It is inside the app, so it works without internet and no photo leaves your phone.
 
 **Is it really free?** Yes, and there are no ads.
 
