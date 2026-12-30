@@ -21,7 +21,8 @@ Phones sharpen, smooth and brighten every picture before you see it. Skin turns 
 - **More pixels**, made from several frames. You can take the next photo while the detail is added
 - **Portraits** of people, pets and things, cut out by distance. People and the friends beside them stay sharp, and the background gets blurrier the further away it is. The blur starts out natural, and you can set it from f 1.4 to f 16
 - **Five portrait lights:** Natural, Studio, Stage, Stage Mono and High-Key
-- **Night photos** with a tab of their own, and **Auto HDR**, which keeps bright skies
+- **Auto HDR** keeps bright skies. Portraits are exposed for the person, also in front of a bright sky
+- **Night photos** with a tab of their own
 - **Self-timer**, flash, and a screen light for selfies
 
 ### Videos
