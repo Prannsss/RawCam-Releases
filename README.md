@@ -6,7 +6,7 @@ Free. No account, no ads, and your photos and videos stay on your phone.
 
 ### [⬇ Download the newest version](https://github.com/Prannsss/RawCam-Releases/releases/latest)
 
-![RawCam's camera: a portrait with its lights, a night photo, setting the shutter around the button, choosing a LUT, and recording](images/camera.png)
+![RawCam's camera: a portrait with its lights and zoom buttons, a night photo, setting the shutter around the button, choosing a LUT, and recording](images/camera.png)
 
 ![RawCam's gallery and editor: the gallery, the video player, adjusting the exposure, a mask, and turning a photo into a portrait](images/gallery-and-editor.png)
 
@@ -19,7 +19,7 @@ Phones sharpen, smooth and brighten every picture before you see it. Skin turns 
 ### Photos
 - **RAW, JPEG or both.** RAW is saved as DNG, which Lightroom and other editors open
 - **More pixels**, made from several frames. You can take the next photo while the detail is added
-- **Portraits** of people, pets and things, cut out by distance. People and the friends beside them stay sharp, and the background gets blurrier the further away it is
+- **Portraits** of people, pets and things, cut out by distance. People and the friends beside them stay sharp, and the background gets blurrier the further away it is. The blur starts out natural, and you can set it from f 1.4 to f 16
 - **Five portrait lights:** Natural, Studio, Stage, Stage Mono and High-Key
 - **Night photos** with a tab of their own, and **Auto HDR**, which keeps bright skies
 - **Self-timer**, flash, and a screen light for selfies
