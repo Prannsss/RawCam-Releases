@@ -6,6 +6,8 @@
 
 This page holds the finished app and its release notes.
 
+![RawCam: taking a photo, filming, the color mixer, the gallery and the video player](images/preview.png)
+
 ## What it does
 
 - **RAW photos** (DNG), with a JPEG developed by RawCam itself, night photos, and larger photos made from several frames
