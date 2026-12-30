@@ -38,14 +38,6 @@ The phone check, under the info button in RawCam, shows what yours can do. RawCa
 
 Your photos and videos stay on your phone. RawCam has no account and collects nothing. From version 1.6.3 on it goes online for one thing only: to look for new versions on this page, which you can turn off.
 
-## Is this file really RawCam?
-
-From version 1.6.2 on, every release is signed with the same key. Android refuses updates signed by anyone else. To check it yourself, this is the certificate's SHA-256:
-
-```
-B7:B8:1E:94:64:33:28:E0:F2:6F:96:85:80:60:0E:66:83:19:4A:8D:AA:24:47:AD:86:D7:8E:1B:3A:C1:BE:F4
-```
-
 ## Problems and ideas
 
 In RawCam, tap the info button, then **What's new**, and choose **Report a problem** or **Suggest an idea**.
