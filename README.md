@@ -10,8 +10,6 @@ Free. No account, no ads, and your photos and videos stay on your phone.
 
 ![RawCam's gallery and editor: the gallery, the video player, adjusting highlights, the color mixer and a mask](images/gallery-and-editor.png)
 
-*This is the new design, which arrives with version 1.7.0. Until then, the app you download looks different but has these tools.*
-
 ## Why RawCam
 
 Phones sharpen, smooth and brighten every picture before you see it. Skin turns to plastic, skies go white, and it can't be undone. RawCam takes the frames before that happens and develops them itself, so the detail and the colors are yours to decide.
@@ -64,7 +62,7 @@ You need **Android 11 or newer**. The rest depends on what your phone's maker le
 | RAW frames | Everything above |
 | Only the finished picture | JPEG photos and Standard video |
 
-Not sure? The phone check, under the info button in RawCam, tries it out and tells you in plain words. RawCam hasn't been tested on every phone, so please report anything that looks wrong.
+Not sure? The phone check in RawCam tries it out and tells you in plain words. Tap the button with the dots, then **More**, then **Info and phone check**. RawCam hasn't been tested on every phone, so please report anything that looks wrong.
 
 ## Questions
 
@@ -87,7 +85,7 @@ Not sure? The phone check, under the info button in RawCam, tries it out and tel
 
 ## Problems and ideas
 
-In RawCam, tap the info button, then **What's new**, and choose **Report a problem** or **Suggest an idea**.
+In RawCam, tap the button with the dots, then **More**, then **Info and phone check**, and choose **Report a problem** or **Suggest an idea**.
 
 ---
 
