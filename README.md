@@ -6,7 +6,7 @@ Free. No account, no ads, and your photos and videos stay on your phone.
 
 ### [⬇ Download the newest version](https://github.com/Prannsss/RawCam-Releases/releases/latest)
 
-![RawCam's camera: taking a photo, choosing a look, setting ISO around the shutter button, recording, and all controls](images/camera.png)
+![RawCam's camera: a portrait with its lights, a night photo, setting the shutter around the button, choosing a LUT, and recording](images/camera.png)
 
 ![RawCam's gallery and editor: the gallery, the video player, adjusting highlights, the color mixer and a mask](images/gallery-and-editor.png)
 
@@ -19,7 +19,9 @@ Phones sharpen, smooth and brighten every picture before you see it. Skin turns 
 ### Photos
 - **RAW, JPEG or both.** RAW is saved as DNG, which Lightroom and other editors open
 - **More pixels**, made from several frames. You can take the next photo while the detail is added
-- **Night photos** and **Auto HDR**, which keeps bright skies
+- **Portraits** of people, pets and things. The background gets blurrier the further away it is
+- **Five portrait lights:** Natural, Studio, Stage, Stage Mono and High-Key
+- **Night photos** with a tab of their own, and **Auto HDR**, which keeps bright skies
 - **Self-timer**, flash, and a screen light for selfies
 
 ### Videos
@@ -36,6 +38,7 @@ Phones sharpen, smooth and brighten every picture before you see it. Skin turns 
 
 ### Gallery and editor
 - Change the look of a photo or video after you took it
+- Make any photo a portrait, change its blur and light later, or tap what should be sharp
 - Light, colors, curves, a color mixer, and masks for changing one part only
 - Trim videos, and save copies that every app can open
 - **Your originals are never changed**
@@ -51,7 +54,7 @@ ISO, shutter, focus, white balance and brightness by hand, with a histogram, zeb
 
 **Updating:** install the new version over the old one, without uninstalling first. RawCam also tells you when there is a new version and can download it for you.
 
-**Reinstalled, or on a new phone?** Open RawCam's gallery and tap **Find earlier photos and LUTs**.
+**Reinstalled, or on a new phone?** Open RawCam's gallery and tap **Find earlier photos and LUTs**. When it asks, open the RawCam backup file in `Documents/RawCam` to get your own looks, LUTs and edits back.
 
 ## Will it work on my phone?
 
@@ -60,11 +63,15 @@ You need **Android 11 or newer**. The rest depends on what your phone's maker le
 | The lens gives apps | What you get |
 | --- | --- |
 | RAW frames | Everything above |
-| Only the finished picture | JPEG photos and Standard video |
+| Only the finished picture | JPEG photos, portraits and Standard video |
+
+Portraits need a 64-bit phone, which most phones with Android 11 or newer are.
 
 Not sure? The phone check in RawCam tries it out and tells you in plain words. Tap the button with the dots, then **More**, then **Info and phone check**. RawCam hasn't been tested on every phone, so please report anything that looks wrong.
 
 ## Questions
+
+**Why is it about 47 MB?** Most of that is what finds people and distances for portraits. It is inside the app, so it works without internet and no photo leaves your phone.
 
 **Is it really free?** Yes, and there are no ads.
 
