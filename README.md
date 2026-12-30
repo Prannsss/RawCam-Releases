@@ -8,7 +8,7 @@ Free. No account, no ads, and your photos and videos stay on your phone.
 
 ![RawCam's camera: a portrait with its lights, a night photo, setting the shutter around the button, choosing a LUT, and recording](images/camera.png)
 
-![RawCam's gallery and editor: the gallery, the video player, adjusting highlights, the color mixer and a mask](images/gallery-and-editor.png)
+![RawCam's gallery and editor: the gallery, the video player, adjusting the exposure, a mask, and turning a photo into a portrait](images/gallery-and-editor.png)
 
 ## Why RawCam
 
@@ -38,7 +38,7 @@ Phones sharpen, smooth and brighten every picture before you see it. Skin turns 
 
 ### Gallery and editor
 - Change the look of a photo or video after you took it
-- Make any photo a portrait, change its blur and light later, or tap what should be sharp
+- Make any photo a portrait, change its blur and light later, or tap what should be sharp. Photos with somebody in them have a button for it
 - Light, colors, curves, a color mixer, and masks for changing one part only
 - Trim videos, and save copies that every app can open
 - **Your originals are never changed**
