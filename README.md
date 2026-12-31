@@ -21,12 +21,14 @@ Phones sharpen, smooth and brighten every picture before you see it. Skin turns 
 - **More pixels**, made from several frames. You can take the next photo while the detail is added
 - **Portraits** of people, pets and things, cut out by distance. People and the friends beside them stay sharp, and the background gets blurrier the further away it is. The blur starts out natural, and you can set it from f 1.4 to f 16. While you aim, a preview follows the outline of the person, also when they lie down
 - **Five portrait lights:** Natural, Studio, Stage, Stage Mono and High-Key
-- **Auto HDR** keeps bright skies. Portraits are exposed for the person, also in front of a bright sky
+- **Auto HDR** keeps bright skies, at 48 MP too on phones that have it. Portraits are exposed for the person, also in front of a bright sky
 - **Night photos** with a tab of their own
 - **Self-timer**, flash, and a screen light for selfies
 
 ### Videos
 - **RAW to Log** for color grading, or **RAW color** with your look recorded in
+- **Switch between the front and the back camera while recording**, in one video. The picture stands still for about a second, and the sound goes on
+- **Pause and continue** in the same video
 - **Open Gate**, which records the whole sensor so you can crop later, and 11 other aspect ratios
 - **Steady video** from the gyroscope, for handheld shots or walking
 - **10-bit color** where the phone allows it
