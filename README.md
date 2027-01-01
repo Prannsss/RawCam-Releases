@@ -21,7 +21,10 @@ Phones sharpen, smooth and brighten every picture before you see it. Skin turns 
 - **More pixels**, made from several frames. You can take the next photo while the detail is added
 - **Portraits** of people, pets and things, cut out by distance. People and the friends beside them stay sharp, and the background gets blurrier the further away it is. The blur starts out natural, and you can set it from f 1.4 to f 16. While you aim, a preview follows the outline of the person, also when they lie down
 - **Five portrait lights:** Natural, Studio, Stage, Stage Mono and High-Key
-- **Auto HDR** keeps bright skies, at 48 MP too on phones that have it. Portraits are exposed for the person, also in front of a bright sky
+- **HDR** with Auto, On and Off. Auto decides for each scene, and a bright sky is spared with Off too. Portraits are exposed for the person, also in front of a bright sky
+- **Rooms with a bright window** show both: what is outside, and the true colors inside
+- **Straight lines with the ultrawide lens.** Poles, doors and walls near the corners don't bend, in photos, videos and on the screen. You can turn it off
+- **Less grain in dim rooms**, and nothing is sharpened: what you see is what the lens drew
 - **Night photos** with a tab of their own
 - **Self-timer**, flash, and a screen light for selfies
 
@@ -35,13 +38,14 @@ Phones sharpen, smooth and brighten every picture before you see it. Skin turns 
 - **Sound styles** for voices and music, with noise removal you can adjust
 
 ### Looks and LUTs
-- Built-in looks for photos and videos
+- Built-in looks for photos and videos. **Snapshot** is clear and warm, **Original** is the plain picture, and **Boost** is Original with stronger colors
 - Import your own `.cube` LUTs, also ones made for Apple Log, S-Log3 or Blackmagic cameras
 - Make a look yourself, and share it with a friend as a QR code
 
 ### Gallery and editor
 - Change the look of a photo or video after you took it
 - Compare the RAW file with the JPEG, or Log with color, with one tap
+- Details tell how a photo or video was made: its look, and whether HDR merged several frames
 - Make any photo a portrait, change its blur and light later, or tap what should be sharp. Photos with somebody in them have a button for it
 - Light, colors, curves, a color mixer, and masks for changing one part only
 - Trim videos, and save copies that every app can open
@@ -85,7 +89,7 @@ Not sure? The phone check in RawCam tries it out and tells you in plain words. T
 
 **My video won't open in another app.** Many social apps can't open 10-bit or Open Gate videos. Share it from RawCam's gallery, which offers a copy they can open.
 
-**The RAW file looks flat or dark.** That is normal. It holds everything the sensor saw, so you can decide how it should look. HDR photos are exposed for the bright parts, so they are the darkest when you tap **RAW** in the gallery.
+**The RAW file looks flat or dark.** That is normal in an editor. It holds everything the sensor saw, so you can decide how it should look. HDR photos are exposed for the bright parts, so they are the darkest when you tap **RAW** in the gallery. New RAW files also carry the finished picture, which many other galleries show instead.
 
 ## Privacy
 
